@@ -1,7 +1,9 @@
 ---
 title: Storage SSD vs. HDD
+date: 2026-12-07
 ---
 # Storage: SSD vs. HDD
+> **Category:** [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 
 Storage is where a computer keeps games, applications, photos, videos, and personal files even after it is shut down. Imagine storing your personal items in a chest. When choosing storage for a gaming PC, the two common options are solid-state drives (SSDs) and hard disk drives (HDDs). Both can store files, but they work differently.
 

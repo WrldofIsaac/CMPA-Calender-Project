@@ -1,5 +1,6 @@
 ---
 title: PC Components & Hardware
+date: 2026-12-07
 ---
 **---**  
 # **PC Components & Hardware** 

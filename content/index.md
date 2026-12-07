@@ -11,7 +11,7 @@ title: Template for Knowledge Base Docs Websites
 - [[Best-PC-Builds-for-Different-Games/index|Best PC Builds for Different Games]]
 - [[Budget-Friendly-PC-Builds/index|Budget-Friendly PC Builds]]
 
-Welcome to my page and here's a small scope of what it's going to be about down below.
+## Start here
 
 
 [About Me](about/about.md)
