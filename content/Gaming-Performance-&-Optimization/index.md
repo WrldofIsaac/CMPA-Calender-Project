@@ -14,10 +14,10 @@ Having good PC parts is important, but knowing how to use them properly matters 
 
 Pages in This Category
 
-- [[Gaming-Performance-&-Optimization/understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
-- [[Gaming-Performance-&-Optimization/in-game-graphics-settings|In-Game Graphics Settings]]
-- [[Gaming-Performance-&-Optimization/windows-and-driver-optimization|Windows and Driver Optimization]]
-- [[Gaming-Performance-&-Optimization/cooling-and-thermals|Cooling and Thermals]]
+- [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]]
+- [[In-Game-Graphics-Settings|In-Game Graphics Settings]]
+- [[Windows-and-Driver-Optimization|Windows and Driver Optimization]]
+- [[Cooling-and-Thermals|Cooling and Thermals]]
 
 ## Related Categories
 

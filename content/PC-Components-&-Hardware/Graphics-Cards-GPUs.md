@@ -3,6 +3,7 @@ title: Graphics Cards / GPIU
 date: 2026-12-07
 ---
 # Graphics Cards (GPUs)
+
 > **Category:** [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 
 The graphics card, also known as a GPU is one of the most important parts of a gaming PC. It creates the images that appear on your screen, which includes the lighting, shadows and VFX. If someone wants to play newer games at a higher resolution like 4K or use demanding graphics settings, the GPU can make a major difference.

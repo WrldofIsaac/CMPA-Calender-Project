@@ -3,6 +3,7 @@ title: Motherboards & Power Supplies
 date: 2026-12-07
 ---
 # Motherboards and Power Supplies
+
 > **Category:** [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 
 The motherboard and power supply do not always get as much attention as the CPU or graphics card, but they are essential of how your PC can turn on and post on your screen. The motherboard is the main board that connects the components. The power supply unit (PSU) takes power from the wall and delivers it to the parts inside the computer.

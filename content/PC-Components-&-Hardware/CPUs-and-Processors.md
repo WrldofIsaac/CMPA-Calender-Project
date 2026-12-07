@@ -3,6 +3,7 @@ title: CPU & Processors
 date: 2026-12-07
 ---
 # CPUs & Processors
+
 > **Category:** [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 
 The CPU also known as the central processing unit, is often described as the brain of a computer. It the main hardware component in a computer or smart device that executes program instructions and coordinates system operations. When you think about building a gaming PC, the graphics card is usually hardware that gets the most attention, but the CPU still matters as well. A powerful GPU can still be bottlenecked (held back) if the CPU cannot keep up with it.

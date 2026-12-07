@@ -3,6 +3,7 @@ title: RAM / Memory
 date: 2026-12-07
 ---
 # RAM and Memory
+
 > **Category:** [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 
 **RAM** (Random Access Memory) is your computer's **short-term memory**. It acts as a fast digital workspace or workbench where your processor (CPU) temporarily holds the data and instructions it needs _right now_ for open apps and active tasks.

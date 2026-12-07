@@ -32,7 +32,7 @@ Processors and graphics cards produce heat while gaming. If they get too hot, th
 ## Related Pages
 
 - [[Motherboards-and-Power-Supplies|Motherboard, Power Supply & Case]]
-- [[Gaming-Performance-&-Optimization/windows-and-driver-optimization|Windows and Driver Optimization]]
-- [[Gaming-Performance-&-Optimization/understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
+- [[Windows-and-Driver-Optimization|Windows and Driver Optimization]]
+- [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]]
 
 *Sources are listed on the [[references|References]] page.*
