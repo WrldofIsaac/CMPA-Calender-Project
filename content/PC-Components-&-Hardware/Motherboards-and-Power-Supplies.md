@@ -37,3 +37,5 @@ It is important to choose a quality PSU rather than focusing only on a low price
 5. Make sure the case has room for the graphics card and cooling.
 
 These checks connect to the other categories in this topic which are the [[CPUs-and-Processors|CPU]], [[Graphics-Cards-GPUs|GPU]], [[RAM-and-Memory|RAM]], and [[Storage-SSD-vs-HDD|Storage]]. 
+
+*Sources are listed on the [[references|References]] page.*

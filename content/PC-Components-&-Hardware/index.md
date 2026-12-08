@@ -31,3 +31,5 @@ The picture below shows the inside of a desktop computer and some of its main co
 This PDF provides more information about your computers' hardware and explains more in depth how the different components work together. 
 
 ![[Computer Concepts.pdf]]
+
+[[index|Back to Home]]

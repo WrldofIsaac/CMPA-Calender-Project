@@ -30,3 +30,6 @@ It is also important that you check the [[Motherboards-and-Power-Supplies|Mother
 ## Buying without overspending
 
 I would not automatically buy the most expensive GPU available. Especially with how expensive the prices are due to miners and AI. First, I would decide what games will I be playing, and look a the performance test. A midrange GPU can be more than enough for gaming and will leave you for more [[RAM-and-Memory|RAM]] or more [[Storage-SSD-vs-HDD|SSD]] space. 
+
+*Sources are listed on the [[references|References]] page.*
+

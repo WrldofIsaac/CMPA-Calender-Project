@@ -22,3 +22,7 @@ Not every game require the same type of computer. Some games need stroger graphi
 - [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 - [[Budget-Friendly-PC-Builds/index|Budget-Friendly PC Builds]]
 - [[Gaming-Performance-&-Optimization/index|Gaming Performance & Optimization]]
+
+[[index|Back to Home]]
+
+

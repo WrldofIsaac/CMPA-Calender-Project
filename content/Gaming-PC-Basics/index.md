@@ -22,3 +22,5 @@ Getting into PC gaming can be exciting, but knowing where to start can seem a li
 
 - [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 - [[Budget-Friendly-PC-Builds/index|Budget-Friendly PC Builds]]
+
+[[index|Back to Home]]

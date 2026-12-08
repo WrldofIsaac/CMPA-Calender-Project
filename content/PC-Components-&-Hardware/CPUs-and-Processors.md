@@ -36,3 +36,5 @@ Making sure that you have a balanced system is better than just spending too muc
 ## Final Thought
 
 I would compare the benchmark stats before choosing a processor. The best CPU for you should fit your budget and cater to your gaming needs. 
+
+*Sources are listed on the [[references|References]] page.*

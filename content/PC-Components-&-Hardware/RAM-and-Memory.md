@@ -36,3 +36,6 @@ Many gaming builds only use 2 RAM sticks so they can run dual-channel mode.
 ## Final thoughts
 
 RAM is only one part of performance. The [[CPUs-and-Processors|CPU]] works with system memory, while the [[Graphics-Cards-GPUs|GPU]] has its own video memory called VRAM. These are different kinds of memory and should not be confused.
+
+*Sources are listed on the [[references|References]] page.*
+

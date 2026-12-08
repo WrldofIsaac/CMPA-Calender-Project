@@ -30,3 +30,6 @@ For a gaming PC, I would usually make an SSD preferably a NVMe the main drive fo
 ## Keep your files safe
 
  A drive can fail, whether it is an SSD or HDD, so having an extra one matters a lot! The best storage setup will be one that gives you enough room, keeps games loading quickly and that can protect files. 
+
+*Sources are listed on the [[references|References]] page.*
+
