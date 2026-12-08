@@ -35,8 +35,8 @@ Higher FPS means less time between frames:
 
 ## Related Pages
 
-- [[In-Game-Graphics-Settings|In-Game Graphics Settings]]
-- [[Graphics-Cards-GPUs|Graphics Card Guide]]
+- [[In-Game-Graphics-Settings|In Game Graphics Settings]]
+- [[Graphics-Cards-GPUs|Graphics Cards & GPUs]]
 - [[Esports-and-Competitive-Builds|Esports and Competitive Builds]]
 
 *Sources are listed on the [[references|References]] page.*

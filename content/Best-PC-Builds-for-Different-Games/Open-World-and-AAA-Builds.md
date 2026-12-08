@@ -22,7 +22,7 @@ Big games such as Cyberpunk 2077, Elden Ring, and Baldur's Gate 3 have more deta
 | Mid-range | 1080p to 1440p | High settings at 60+ FPS |
 | High-end | 1440p to 4K | Very high settings, ray tracing options |
 | Enthusiast | 4K | Maximum settings with upscaling |
-# ## Recommended Hardware Components
+## Recommended Hardware Components
 
 | Part          | Recommendation                                                    | Notes                                                                    |
 | ------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------ |
