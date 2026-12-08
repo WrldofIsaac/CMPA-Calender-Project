@@ -35,7 +35,7 @@ To see what real players use, the [Steam Hardware & Software Survey](https://sto
 ## Related Pages
 
 - [[Gaming-PC-Basics/pc-vs-console-gaming|PC vs Console Gaming]]
-- [[essential-components-overview]]
+- [[essential-components-overviews|Essential Component Overview]]
 - [[entry-level-build|Entry-Level Build]]
 
 *Sources are listed on the [[references|References]] page.*

@@ -61,7 +61,7 @@ Used in: [[windows-and-driver-optimization|Windows and Driver Optimization]]
 Used in: [[what-is-a-gaming-pc|What Is a Gaming PC?]]
 
 **Valve. *Steam Store* (game system requirements pages).** <https://store.steampowered.com/>
-Used in: [[essential-components-overview|Essential Components Overview]], [[Strategy-and-Simulation-Builds|Strategy and Simulation Builds]]
+Used in: [[essential-components-overviews|Essential Components Overview]], [[Strategy-and-Simulation-Builds|Strategy and Simulation Builds]]
 
 ## PC Building Sites, Reviews, and Tools
 

@@ -16,7 +16,7 @@ Getting into PC gaming can be exciting, but knowing where to start can seem a li
 
 - [[what-is-a-gaming-pc|What Is a Gaming PC?]]
 - [[pc-vs-console-gaming|PC vs Console Gaming]]
-- [[essential-components-overview|Essential Components Overview]]
+- [[essential-components-overviews|Essential Components Overview]]
 
 ## Related Categories
 
