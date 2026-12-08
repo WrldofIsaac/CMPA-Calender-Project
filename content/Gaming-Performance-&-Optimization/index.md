@@ -17,7 +17,7 @@ Pages in This Category
 - [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]]
 - [[In-Game-Graphics-Settings|In-Game Graphics Settings]]
 - [[Windows-and-Driver-Optimization|Windows and Driver Optimization]]
-- [[Cooling-and-Thermals|Cooling and Thermals]]
+- [[cooling-and-thermals|Cooling and Thermals]]
 - [[Reducing-Input-Lag-and-Network-Latency|Reducing Input Lag and Network Latency]]
 
 ## Related Categories

@@ -17,7 +17,7 @@ Used in: [[CPUs-and-Processors|CPUs and Processors]]
 Used in: [[Pc-Cases|PC Cases]]
 
 **Wikipedia. *Dynamic frequency scaling.*** <https://en.wikipedia.org/wiki/Dynamic_frequency_scaling>
-Used in: [[Cooling-and-Thermals|Cooling and Thermals]]
+Used in: [[cooling-and-thermals|Cooling and Thermals]]
 
 **Wikipedia. *Frame rate.*** <https://en.wikipedia.org/wiki/Frame_rate>
 Used in: [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]]
