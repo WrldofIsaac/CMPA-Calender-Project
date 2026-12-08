@@ -72,7 +72,7 @@ Used in: [[Esports-and-Competitive-Builds|Esports and Competitive Builds]]
 Used in: [[Best-Value-Upgrades|Best Value Upgrades]]
 
 **PCPartPicker. *PC parts picker and price tracker.*** <https://pcpartpicker.com/>
-Used in: [[Budget-Friendly-PC-Builds/entry-level-build|The Entry-Level Build]], [[Budget-Friendly-PC-Builds/buying-used-and-finding-deals|Buying Used and Finding Deals]], [[Best-Value-Upgrades|Best Value Upgrades]]
+Used in: [[entry-level-build|The Entry-Level Build]], [[Budget-Friendly-PC-Builds/buying-used-and-finding-deals|Buying Used and Finding Deals]], [[Best-Value-Upgrades|Best Value Upgrades]]
 
 **TechPowerUp. *GPU Specs Database.*** <https://www.techpowerup.com/gpu-specs/>
 Used in: [[Graphics-Cards-GPUs|Graphics Cards, GPUs]], [[Open-World-and-AAA-Builds|Open-World and AAA Builds]]

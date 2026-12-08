@@ -58,6 +58,6 @@ A larger case can hold a smaller board, but a smaller case cannot hold a larger 
 
 - [[Motherboards-and-Power-Supplies|Motherboard and Power Supplies]]
 - [[cooling-and-thermals|Cooling and Thermals]]
-- [[Entry-Level-Build]]
+- [[entry-level-build]]
 
 *Sources are listed on the [[references|References]] page.*

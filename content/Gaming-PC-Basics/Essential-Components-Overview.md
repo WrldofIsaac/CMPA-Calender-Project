@@ -28,6 +28,6 @@ Every gaming PC is made of the same core parts. Knowing what each one does makes
 
 - [[What-Is-A-Gaming-Pc|What Is a Gaming PC?]]
 - [[PC-Components-&-Hardware/index|PC Components & Hardware]]
-- [[Entry-Level-Build|The Entry-Level Build]]
+- [[entry-level-build|The Entry-Level Build]]
 
 *Sources are listed on the [[references|References]] page.*
