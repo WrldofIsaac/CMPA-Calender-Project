@@ -17,15 +17,15 @@ You don't need to replace your whole computer to get better performance. You can
 5. **Monitor:** a higher refresh rate can transform how a game feels.
 ## Before You Upgrade
 
-- Identify your bottlenecking issue (see [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]])
+- Identify your bottlenecking issue (see [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]])
 - Check that your power supply can handle a new graphics card
 - Confirm the new part fits your case and motherboard
-- Try free fixes first, such as [[Windows-and-Driver-Optimization|Windows and Driver Optimization]]
+- Try free fixes first, such as [[windows-and-driver-optimization|Windows and Driver Optimization]]
 
 ## Related Pages
 
 - [[RAM-and-Memory|Ram and Memory]]
 - [[Storage-SSD-vs-HDD|Storage: SSD vs HDD]]
-- [[Buying-Used-and-Finding-Deals|Buying Used and Finding Deals]]
+- [[buying-used-and-finding-deals|Buying Used and Finding Deals]]
 
 *Sources are listed on the [[references|References]] page.*

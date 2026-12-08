@@ -44,7 +44,7 @@ Big games such as Cyberpunk 2077, Elden Ring, and Baldur's Gate 3 have more deta
 ## Related Pages
 
 - [[Graphics-Cards-GPUs|Graphics Cards]]
-- [[Gaming-Performance-&-Optimization/in-game-graphics-settings|In-Game Graphics Settings]]
+- [[in-game-graphics-settings|In-Game Graphics Settings]]
 - [[Strategy-and-Simulation-Builds|Strategy and Simulation Builds]]
 
 *Sources are listed on the [[references|References]] page.*

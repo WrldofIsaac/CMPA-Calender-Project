@@ -15,8 +15,8 @@ Building a gaming PC doesn't mean you have to throw thousands of dollars into a 
 ## Pages in This Category
 
 - [[entry-level-build|Entry Level Build]]
-- [[Best-Value-Upgrades|Best Value Upgrades]]
-- [[Buying-Used-and-Finding-Deals|Buying Used and Finding Deals]]
+- [[best-value-upgrades|Best Value Upgrades]]
+- [[buying-used-and-finding-deals|Buying Used and Finding Deals]]
 
 ## Related Categories
 

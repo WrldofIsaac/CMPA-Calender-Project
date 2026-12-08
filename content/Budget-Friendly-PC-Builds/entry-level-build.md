@@ -35,8 +35,8 @@ An entry-level gaming PC aims for smooth **1080p gaming** at a price that makes 
 
 ## Related Pages
 
-- [[Essential-Components-Overview|Essential Components Overview]]
-- [[Best-Value-Upgrades|Best Value Upgrades]]
+- [[essential-components-overview|Essential Components Overview]]
+- [[best-value-upgrades|Best Value Upgrades]]
 - [[Esports-and-Competitive-Builds|Esports and Competitive Builds]]
 
 *Sources are listed on the [[references|References]] page.*

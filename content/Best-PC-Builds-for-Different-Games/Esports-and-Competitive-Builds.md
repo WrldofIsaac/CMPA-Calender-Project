@@ -30,7 +30,7 @@ Testers like [Gamers Nexus](https://gamersnexus.net/) published a detailed CPU a
 
 ## Related Pages
 
-- [[Gaming-Performance-&-Optimization/understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
+- [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
 - [[CPUs-and-Processors|CPUs and Processors]]
 - [[entry-level-build|The Entry Level Build]]
 

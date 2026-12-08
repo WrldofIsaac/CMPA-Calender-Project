@@ -43,8 +43,8 @@ High FPS isn't the whole story. Two kinds of delay can make a game feel sluggish
 
 ## Related Pages
 
-- [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rates]]
-- [[Windows-and-Driver-Optimization|Windows and Driver Optimization]]
+- [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rates]]
+- [[windows-and-driver-optimization|Windows and Driver Optimization]]
 - [[Best-PC-Builds-for-Different-Games/index|Best PC Builds for Different Games]]
 
 *Sources are listed on the [[references|References]] page.*

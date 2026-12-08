@@ -36,7 +36,7 @@ Changing a few options in a game's menu can raise your frame rate dramatically, 
 ## Related Pages
 
 - [[Graphics-Cards-GPUs|Graphics Cards & GPUs]]
-- [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]]
+- [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
 - [[Open-World-and-AAA-Builds|Open-World and AAA Builds]]
 
 *Sources are listed on the [[references|References]] page.*

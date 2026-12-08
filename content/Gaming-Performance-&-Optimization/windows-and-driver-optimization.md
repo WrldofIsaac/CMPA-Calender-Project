@@ -38,6 +38,6 @@ It is recommended to keep at least 10 to 15 percent of your SSD free so it can w
 
 - [[Storage-SSD-vs-HDD|Storage: SSD vs HDD]]
 - [[cooling-and-thermals|Cooling and Thermals]]
-- [[Best-Value-Upgrades|Best Value Upgrades]]
+- [[best-value-upgrades|Best Value Upgrades]]
 
 *Sources are listed on the [[references|References]] page.*

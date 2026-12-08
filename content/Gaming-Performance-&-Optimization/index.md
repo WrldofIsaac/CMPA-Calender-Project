@@ -14,11 +14,11 @@ Having good PC parts is important, but knowing how to use them properly matters 
 
 Pages in This Category
 
-- [[Understanding-Fps-and-Refresh-Rate|Understanding FPS and Refresh Rate]]
-- [[In-Game-Graphics-Settings|In-Game Graphics Settings]]
-- [[Windows-and-Driver-Optimization|Windows and Driver Optimization]]
+- [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
+- [[in-game-graphics-settings|In-Game Graphics Settings]]
+- [[windows-and-driver-optimization|Windows and Driver Optimization]]
 - [[cooling-and-thermals|Cooling and Thermals]]
-- [[Reducing-Input-Lag-and-Network-Latency|Reducing Input Lag and Network Latency]]
+- [[reducing-input-lag-and-network-latency|Reducing Input Lag and Network Latency]]
 
 ## Related Categories
 

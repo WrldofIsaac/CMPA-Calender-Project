@@ -36,7 +36,7 @@ Being able to be smart at shopping can help stretch and increase your budget. Us
 ## Related Pages
 
 - [[entry-level-build|The Entry Level Build]]
-- [[Best-Value-Upgrades|Best Value Upgrades]]
+- [[best-value-upgrades|Best Value Upgrades]]
 - [[Motherboards-and-Power-Supplies|Motherboards and Power Supplies]]
 
 *Sources are listed on the [[references|References]] page.*
