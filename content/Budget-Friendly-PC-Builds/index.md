@@ -1,5 +1,6 @@
 ---
 title: Budget-Friendly PC Builds
+date: 2026-12-07
 ---
 **---**  
 # **Budget-Friendly PC Builds**  
@@ -13,9 +14,9 @@ Building a gaming PC doesn't mean you have to throw thousands of dollars into a 
 
 ## Pages in This Category
 
-- [[Budget-Friendly-PC-Builds/entry-level-build|The Entry-Level Build]]
-- [[Budget-Friendly-PC-Builds/best-value-upgrades|Best Value Upgrades]]
-- [[Budget-Friendly-PC-Builds/buying-used-and-finding-deals|Buying Used and Finding Deals]]
+- [[Entry-Level-Build|Entry Level Build]]
+- [[Best-Value-Upgrades|Best Value Upgrades]]
+- [[Buying-Used-and-Finding-Deals|Buying Used and Finding Deals]]
 
 ## Related Categories
 

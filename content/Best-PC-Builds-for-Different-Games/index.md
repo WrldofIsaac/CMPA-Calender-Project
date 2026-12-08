@@ -13,7 +13,7 @@ Not every game require the same type of computer. Some games need stroger graphi
 ## Pages in This Category
 
 - [[Esports-and-Competitive-Builds|Esports and Competitive Builds]]
-- [[Open-World-and-AAA-Builds|Open-World and AAA Builds]]
+- [[Open-World-and-AAA-Builds|Open World and AAA Builds]]
 - [[Strategy-and-Simulation-Builds|Strategy and Simulation Builds]]
 
 ## Related Categories
