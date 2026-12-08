@@ -27,6 +27,7 @@ An entry-level gaming PC aims for smooth **1080p gaming** at a price that makes 
 | PSU     | Good 550 to 650 W, 80 PLUS rated |
 | Case    | Good airflow, basic features     |
 
+![[Entry level build.jpg]]
 ## What to Skip
 
 - Expensive RGB lighting

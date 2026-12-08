@@ -17,6 +17,7 @@ High FPS isn't the whole story. Two kinds of delay can make a game feel sluggish
 5. **Use a wired or low-latency mouse and keyboard.** 
 6. **Enable Game Mode** on your monitor or TV if it has one.
 
+![[Input Lag.png]]
 ## Reducing Network Latency (Ping)
 
 | Problem | What to Try |
@@ -27,6 +28,7 @@ High FPS isn't the whole story. Two kinds of delay can make a game feel sluggish
 | Old router | Restart it, update its firmware, or upgrade it |
 | Packet loss | Test the cable or call your internet provider |
 
+![[Ping Explained.jpg]]
 ## Ping Guide
 
 - **Under 30 ms:** excellent

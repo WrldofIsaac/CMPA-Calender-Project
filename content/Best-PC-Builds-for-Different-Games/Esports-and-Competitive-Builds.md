@@ -8,6 +8,7 @@ date: 2026-12-07
 
 Competitive games such as Call of Duty, Valorant, Counter-Strike 2, League of Legends, and Fortnite reward **high frame rates and low latency** over visual detail. These games are usually not very demanding on graphics, so you can reach very high FPS without top-tier hardware.
 
+![[Valorant.jpg]]
 ## Priorities
 
 1. **Fast CPU:** competitive games often depend heavily on single-core speed.

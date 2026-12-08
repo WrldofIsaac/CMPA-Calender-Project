@@ -15,6 +15,8 @@ Being able to be smart at shopping can help stretch and increase your budget. Us
 - **Open-box and refurbished items:** often cheaper with a warranty.
 - **Used marketplaces:** best for cases, coolers, and some GPUs. Example: Facebook Marketplace or eBay.
 
+![[Pc part picker.jpg]]
+
 ## What Is Safer to Buy Used?
 
 | Part         | Used Risk      | Notes                            |

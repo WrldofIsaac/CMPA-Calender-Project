@@ -14,6 +14,7 @@ Software can hold back good hardware. Keeping Windows and your drivers updated a
 - **AMD:** get them from [AMD Drivers & Support](https://www.amd.com/en/support).
 - Update your motherboard chipset drivers and BIOS if your manufacturer recommends it. (Usually you'll never have to update it unless your PC is severely acting up.)
 
+![[AMD and Nvidia.jpg]]
 ## Windows Tips
 
 1. Install Windows updates, then restart.

@@ -18,6 +18,7 @@ Higher FPS means less time between frames:
 | 60  | about 16.7 ms  |
 | 144 | about 6.9 ms   |
 | 240 | about 4.2 ms   |
+![[Refresh Rate Comparison.jpg]]
 
 ## Matching FPS to Your Monitor
 
@@ -30,6 +31,8 @@ Higher FPS means less time between frames:
 1. **30 FPS:** playable, but noticeably less smooth.
 2. **60 FPS:** the common baseline for most players.
 3. **120+ FPS:** preferred for competitive games.
+
+![[FPS.jpg]]
 
 > **Remember:** Stable frames matter as much as high averages. A steady 60 FPS often feels better than an average of 90 that keeps dipping.
 

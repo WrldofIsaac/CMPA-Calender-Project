@@ -8,6 +8,8 @@ date: 2026-12-07
 
 You don't need to replace your whole computer to get better performance. You can target a single component and it will change your whole gaming experience. You can use sites like [Logical Increments](https://www.logicalincrements.com/) tier system, can help you see which part to upgrade next.
 
+![[Best value upgrades.jpg]]
+
 ## Upgrade Order (Usually)
 
 1. **Hard drive to SSD:** huge gains in boot and load times.

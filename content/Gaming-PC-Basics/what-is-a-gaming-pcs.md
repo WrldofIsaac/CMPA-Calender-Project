@@ -8,6 +8,7 @@ date: 2026-12-07
 
 A **gaming PC** is a personal computer built or configured to run video games smoothly. Unlike a basic office computer, it has a powerful graphics card, a fast CPU, and enough memory to render detailed 3D worlds.
 
+![[Gaming PC.jpg]]
 ## What Makes It Different?
 
 | Feature | Everyday PC | Gaming PC |
@@ -24,6 +25,7 @@ A **gaming PC** is a personal computer built or configured to run video games sm
 - **Custom-built:** assembled by you from individually chosen parts, offering the most control and value.
 - **Gaming laptop:** portable, but harder to upgrade and more expensive for the same power.
 
+![[Prebuilt vs Built.jpg]]
 ## Why People Choose PC
 
 1. **Performance headroom:** you can upgrade parts as games get more demanding.

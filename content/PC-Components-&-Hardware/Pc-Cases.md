@@ -17,6 +17,7 @@ The [computer case](https://en.wikipedia.org/wiki/Computer_case) holds and prote
 | **Mini tower** | micro-ATX, mini-ITX | Compact and affordable | Less room for parts and fans |
 | **Small form factor (SFF)** | mini-ITX | Tiny and portable | Hard to build in; limited cooling and parts |
 
+![[PC Cases.png]]
 ## Motherboard Compatibility
 
 Your case must support the **form factor** of your motherboard:
@@ -43,6 +44,8 @@ A larger case can hold a smaller board, but a smaller case cannot hold a larger 
 - **Tempered glass panels** show off your build but can trap more heat.
 - **Solid panels with sound dampening** makes the PC quieter, but may reduce airflow.
 - **RGB lighting** is optional and adds cost without improving performance.
+
+![[Tempered vs Solid Panel.jpg]]
 
 > **Tip:** For most gaming builds, pick airflow first and looks second. A cooler PC usually runs faster and quieter.
 

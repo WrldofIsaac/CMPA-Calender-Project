@@ -29,6 +29,7 @@ Processors and graphics cards produce heat while gaming. If they get too hot, th
 | Air cooler     | Reliable, simple, affordable | Can be large              |
 | Liquid cooling | Clean look, stronger cooling | Costs more, pump can fail |
 
+![[Liquid Cooling.jpg]]
 ## Related Pages
 
 - [[Motherboards-and-Power-Supplies|Motherboard, Power Supply & Case]]

@@ -8,6 +8,7 @@ date: 2026-12-07
 
 Big games such as Cyberpunk 2077, Elden Ring, and Baldur's Gate 3 have more detailed worlds, advanced lighting, and larger textures than most games. These titles push the **graphics card** hardest.
 
+![[Cyber Punk.jpg]]
 ## Priorities
 
 1. **Strong GPU:** this is where most of your budget should go.

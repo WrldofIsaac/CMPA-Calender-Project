@@ -19,6 +19,7 @@ Both platforms offer excellent games, so the right choice depends on your budget
 | Ease of use | Some setup required | Plug and play |
 | Extras | Mods, productivity, streaming | Exclusive games, couch gaming |
 
+![[PC-vs-Console.jpg]]
 ## Strengths of PC
 
 - **Flexibility:** choose your own resolution, frame rate, and settings.

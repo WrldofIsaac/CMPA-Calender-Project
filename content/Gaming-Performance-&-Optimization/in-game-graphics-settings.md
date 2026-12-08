@@ -19,6 +19,7 @@ Changing a few options in a game's menu can raise your frame rate dramatically, 
 | Texture quality | Low (needs VRAM) | High |
 | Post-processing effects | Low to medium | Low |
 
+![[Graphics settings.png]]
 ## A Simple Tuning Process
 
 1. Start with a preset (Medium or High).

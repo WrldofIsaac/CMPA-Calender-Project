@@ -18,12 +18,15 @@ Every gaming PC is made of the same core parts. Knowing what each one does makes
 6. **Power supply (PSU):** delivers stable power. See the [[Motherboards-and-Power-Supplies|Motherboards and Power Supplies]] page.
 7. **Case and cooling:** protect and cool the parts. Both are covered in [[Pc-Cases|PC Cases]].
 
+![[Pc essential components.jpg]]
 ## Don't Forget about the Peripherals
 
 - Monitor
 - Keyboard and mouse
 - Headset or speakers
 - Operating system (usually Windows or linux)
+
+![[Pc peripherals.jpg]]
 ## Related Pages
 
 - [[what-is-a-gaming-pcs|What Is a Gaming PC?]]

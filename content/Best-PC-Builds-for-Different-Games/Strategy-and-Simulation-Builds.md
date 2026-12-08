@@ -8,6 +8,7 @@ date: 2026-12-07
 
 Games like Civilization VI, Cities: Skylines, Minecraft and Microsoft Flight Simulator process huge amounts of data. As the maps, populations, and mods grow, the load now moves from the graphics card to the **CPU and memory**.
 
+![[Flight simulator.jpg]]
 ## Priorities
 
 1. **CPU with strong performance:** late-game turns and large cities can slow down weaker processors.
