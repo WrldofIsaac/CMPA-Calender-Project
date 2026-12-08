@@ -1,5 +1,5 @@
 ---
-title: PC Cases Guide
+title: PC Cases
 date: 2026-12-07
 ---
 # PC Cases
@@ -58,6 +58,6 @@ A larger case can hold a smaller board, but a smaller case cannot hold a larger 
 
 - [[Motherboards-and-Power-Supplies|Motherboard and Power Supplies]]
 - [[Cooling-and-Thermals|Cooling and Thermals]]
-- [[Entry-Level-Build|The Entry-Level Build]]
+- [[Entry-Level-Build]]
 
 *Sources are listed on the [[references|References]] page.*
