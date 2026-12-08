@@ -1,5 +1,6 @@
 ---
 title: Gaming PC Basics
+date: 2026-12-07
 ---
 **---**  
 # **Gaming PC Basics**

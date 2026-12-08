@@ -19,6 +19,7 @@ Now that you've understand the basics of PC gaming from [[Gaming-PC-Basics/index
 - [[RAM-and-Memory|RAM and Memory]] — See how system memory helps games and other programs run.
 - [[Storage-SSD-vs-HDD|Storage: SSD vs. HDD]] — Compare fast SSDs with higher-capacity hard drives.
 - [[Motherboards-and-Power-Supplies|Motherboards and Power Supplies]] — Learn how components connect and how to choose a suitable PSU.
+- [[Pc-Cases|PC Cases]] — Learn more about which case to get to accommodate your gaming and component needs. 
 # Overview of PC Components & Hardware 
 
 The picture below shows the inside of a desktop computer and some of its main components, including the motherboard, CPU, storage, and power supply.
