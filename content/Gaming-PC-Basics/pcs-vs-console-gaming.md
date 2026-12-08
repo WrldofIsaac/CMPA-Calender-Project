@@ -39,7 +39,7 @@ For background on how consoles work as dedicated gaming systems, see this Wikipe
 
 ## Related Pages
 
-- [[what-is-a-gaming-pc|What Is a Gaming PC?]]
+- [[what-is-a-gaming-pcs|What Is a Gaming PC?]]
 - [[Budget-Friendly-PC-Builds/index|Budget-Friendly PC Builds]]
 - [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate]]
 

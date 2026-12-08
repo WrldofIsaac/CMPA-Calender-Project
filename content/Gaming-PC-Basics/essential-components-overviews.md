@@ -26,7 +26,7 @@ Every gaming PC is made of the same core parts. Knowing what each one does makes
 - Operating system (usually Windows or linux)
 ## Related Pages
 
-- [[what-is-a-gaming-pc|What Is a Gaming PC?]]
+- [[what-is-a-gaming-pcs|What Is a Gaming PC?]]
 - [[PC-Components-&-Hardware/index|PC Components & Hardware]]
 - [[entry-level-build|The Entry-Level Build]]
 

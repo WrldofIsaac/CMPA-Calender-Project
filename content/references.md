@@ -26,13 +26,13 @@ Used in: [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate
 Used in: [[Graphics-Cards-GPUs|Graphics Cards / GPUs]]
 
 **Wikipedia. *Input lag.*** <https://en.wikipedia.org/wiki/Input_lag>
-Used in: [[reducing-input-lag-and-network-latency|Reducing Input Lag and Network Latency]]
+Used in: [[reducing-input-lagg-and-network-latency|Reducing Input Lag and Network Latency]]
 
 **Wikipedia. *Motherboard.*** <https://en.wikipedia.org/wiki/Motherboard>
 Used in: [[Motherboards-and-Power-Supplies|Motherboard, Power Supplies]]
 
 **Wikipedia. *Ping (networking utility).*** <https://en.wikipedia.org/wiki/Ping_(networking_utility)>
-Used in: [[reducing-input-lag-and-network-latency|Reducing Input Lag and Network Latency]]
+Used in: [[reducing-input-lagg-and-network-latency|Reducing Input Lag and Network Latency]]
 
 **Wikipedia. *Power supply unit (computer).*** <https://en.wikipedia.org/wiki/Power_supply_unit_(computer)>
 Used in: [[Motherboards-and-Power-Supplies|Motherboards and Power Supplies]]
@@ -47,7 +47,7 @@ Used in: [[understanding-fps-and-refresh-rate|Understanding FPS and Refresh Rate
 Used in: [[Storage-SSD-vs-HDD|Storage: SSD vs HDD]]
 
 **Wikipedia. *Video game console.*** <https://en.wikipedia.org/wiki/Video_game_console>
-Used in: [[pc-vs-console-gaming|PC vs Console Gaming]]
+Used in: [[pcs-vs-console-gaming|PC vs Console Gaming]]
 
 ## Manufacturer and Official Support Sites
 
@@ -58,7 +58,7 @@ Used in: [[windows-and-driver-optimization|Windows and Driver Optimization]]
 Used in: [[windows-and-driver-optimization|Windows and Driver Optimization]]
 
 **Valve. *Steam Hardware & Software Survey.*** <https://store.steampowered.com/hwsurvey>
-Used in: [[what-is-a-gaming-pc|What Is a Gaming PC?]]
+Used in: [[what-is-a-gaming-pcs|What Is a Gaming PC?]]
 
 **Valve. *Steam Store* (game system requirements pages).** <https://store.steampowered.com/>
 Used in: [[essential-components-overviews|Essential Components Overview]], [[Strategy-and-Simulation-Builds|Strategy and Simulation Builds]]

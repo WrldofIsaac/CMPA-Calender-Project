@@ -18,7 +18,7 @@ Pages in This Category
 - [[in-game-graphics-settings|In-Game Graphics Settings]]
 - [[windows-and-driver-optimization|Windows and Driver Optimization]]
 - [[cooling-and-thermals|Cooling and Thermals]]
-- [[reducing-input-lag-and-network-latency|Reducing Input Lag and Network Latency]]
+- [[reducing-input-lagg-and-network-latency|Reducing Input Lag and Network Latency]]
 
 ## Related Categories
 
